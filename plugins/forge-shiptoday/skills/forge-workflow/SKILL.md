@@ -58,46 +58,18 @@ in sync.
 
 ## How to ask the admin
 
-### Codex question lifetime
-
-For fixed choices, prefer supported, permitted native UI. Forge may use a
-negotiated MCP form; after an answered RE-ENTRY, never ask the question again.
-Otherwise use `request_user_input` or `request_user_input_async` only when
-callable and permitted for this question's purpose in the current mode.
-Assess MCP forms and each host tool independently. In Default mode, a
-Plan-only blocking tool does not prohibit the async tool: check its own
-permissions before numbered text. An unexplained MCP rejection is not a
-policy-wide denial. Explicit policy prohibiting the question across routes
-still applies.
-Prefer a compatible blocking control. A permitted async picker may be used
-once; its string options carry exact labels, so show descriptions and full
-approval material in prose before opening it. Respect each tool's actual
-schema: blocking input accepts 2–3 options; that limit does not apply to every
-native control. Do not remove choices to make them fit.
-
-An acknowledgment such as `accepted:true` records submitted delivery only,
-with no answer. Retain the pending question ID, step token and option keys;
-wait for the actual user selection or explicit typed reply before dependent
-work. The async picker can close at turn end or timeout: show the same
-numbered recovery choices before ending the turn unless the user has already
-answered. Never re-open it automatically, force Plan mode, probe forbidden
-tools, or keep it alive with sleeps or polling. A resolved UI event can be
-cleanup, not an answer. Do not bypass host policy rejection through another
-tool. When native input is unavailable or prohibited, use persistent numbered
-choices. Other hosts keep their permitted native controls and existing wait
-protocol.
+Use a compatible, permitted native question tool for fixed choices. Keep
+all choices in order and show the same numbered choices if native controls
+are unavailable or close unanswered, where host policy permits asking. Show
+the complete save or delete proposal first and perform that write only after
+the admin explicitly confirms the displayed proposal. A submission
+acknowledgment, dismissal, or preselected default supplies no confirmation.
+Changes to the proposal require a new confirmation.
 
 ### Claude Code questions
 
-The examples below use Claude Code's schema. On Codex, translate the full
-choice set to a compatible, permitted native tool under the contract above;
-use numbered recovery when needed. Show the complete save or delete proposal
-before the picker, and perform that write only after explicit confirmation
-of the displayed proposal. An acknowledgment or preselected default never
-authorizes saving or deleting. Changes to the proposal require confirmation
-again.
-
-On Claude Code, when `AskUserQuestion` is compatible and permitted:
+The examples below use Claude Code's schema. On Claude Code, when
+`AskUserQuestion` is compatible and permitted:
 
 Any question with a fixed set of answers goes through `AskUserQuestion`,
 never as a numbered list in your prose. That covers scope, who can run
