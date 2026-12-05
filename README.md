@@ -9,6 +9,8 @@ The official [Claude Code](https://code.claude.com) plugin marketplace from
 | ------ | ----------- |
 | [`forge-shiptoday`](plugins/forge-shiptoday) | Free, AI-powered product development lifecycle automation. Ask Forge by name — `forge, implement PROJ-123` — and it routes your feature requests, bug reports, and architecture explorations through structured PDLC workflows. Without the keyword, Forge stays out of the way. |
 
+See the [Forge for Claude Code guide](https://github.com/ShipToday/forge-plugin-claude#readme) for usage and setup details.
+
 ## Installation
 
 Add this marketplace to Claude Code, then install a plugin from it:
@@ -45,7 +47,6 @@ forge-plugin-claude-mp/
 │       ├── skills/
 │       │   ├── forge-autopilot/SKILL.md
 │       │   └── forge-workflow/SKILL.md
-│       ├── README.md
 │       └── LICENSE
 ├── README.md
 └── LICENSE
