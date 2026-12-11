@@ -7,9 +7,9 @@ The official [Claude Code](https://code.claude.com) plugin marketplace from
 
 | Plugin | Description |
 | ------ | ----------- |
-| [`forge-shiptoday`](plugins/forge-shiptoday) | Free, AI-powered product development lifecycle automation. Ask Forge by name — `forge, implement PROJ-123` — and it routes your feature requests, bug reports, and architecture explorations through structured PDLC workflows. Without the keyword, Forge stays out of the way. |
+| [`forge-shiptoday`](plugins/forge-shiptoday) | **Forge by ShipToday**: free, AI-powered product development lifecycle automation. Ask Forge by name — `forge, implement PROJ-123` — and it routes your feature requests, bug reports, and architecture explorations through structured PDLC workflows. Without the keyword, Forge stays out of the way. |
 
-See the [Forge for Claude Code guide](https://github.com/ShipToday/forge-plugin-claude#readme) for usage and setup details.
+See the [Forge by ShipToday for Claude Code guide](https://github.com/ShipToday/forge-plugin-claude#readme) for usage and setup details.
 
 ## Installation
 
@@ -21,8 +21,8 @@ Add this marketplace to Claude Code, then install a plugin from it:
 ```
 
 The first command registers the marketplace (referenced by its name,
-`shiptoday`). The second installs the Forge plugin from it. Browse everything
-available with `/plugin`.
+`shiptoday`). The second installs the Forge by ShipToday plugin from it.
+Browse everything available with `/plugin`.
 
 To update later:
 
@@ -37,7 +37,7 @@ forge-plugin-claude-mp/
 ├── .claude-plugin/
 │   └── marketplace.json          # Marketplace manifest (lists the plugins)
 ├── plugins/
-│   └── forge-shiptoday/          # The Forge plugin
+│   └── forge-shiptoday/          # The Forge by ShipToday plugin
 │       ├── .claude-plugin/
 │       │   └── plugin.json       # Plugin manifest
 │       ├── .mcp.json             # Forge MCP server definition
@@ -70,7 +70,8 @@ git clone https://github.com/ShipToday/forge-plugin-claude-mp
 /plugin install forge-shiptoday@shiptoday
 ```
 
-To work on the Forge plugin in isolation, point Claude Code at its directory:
+To work on the Forge by ShipToday plugin in isolation, point Claude Code at
+its directory:
 
 ```bash
 claude --plugin-dir ./forge-plugin-claude-mp/plugins/forge-shiptoday
