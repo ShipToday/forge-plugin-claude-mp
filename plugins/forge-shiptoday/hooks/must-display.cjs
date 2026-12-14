@@ -93,10 +93,10 @@
  * looks untidy; a suppressed render costs the user the only view they have
  * of where the run has got to. The hook cannot distinguish the clients
  * where the saving is safe — the PostToolUse event carries no client
- * identity — so it does not try, and never suppresses. Cursor ships no
- * must-display hook at all, which makes the model the sole channel there in
- * any case; Codex ships this hook, where the same unverifiable question
- * applies.
+ * identity — so it does not try, and never suppresses. Codex and Cursor
+ * omit this hook and rely on the assistant to show progress in chat.
+ * Codex Desktop groups systemMessage warnings after the turn ends, too
+ * late to show which step is running.
  *
  * It is also moot for a DELEGATED step: the `forge__update_state` call is
  * made by the sub-agent, so this hook fires in the sub-agent's session (if
